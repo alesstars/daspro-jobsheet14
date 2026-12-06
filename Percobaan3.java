@@ -8,7 +8,7 @@ public class Percobaan3 {
         double saldoAwal;
         int tahun;
 
-        System.out.print("Jumlah saldo awal: ");
+        System.out.print("Juml*+ah saldo awal: ");
         saldoAwal = sc.nextDouble();
         System.out.print("Lamanya investasi (tahun): ");
         tahun = sc.nextInt();
